@@ -59,19 +59,6 @@ class Ata:
 
 </p>
 
----
-
-
-# 📈 GitHub Activity Graph
-
-
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atila-Pasha&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
 
 ---
 
